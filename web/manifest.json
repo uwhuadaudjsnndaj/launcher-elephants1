@@ -5,13 +5,3268 @@
   "minecraft": "1.21.1",
   "java": 21,
   "managedDirs": [
-    "mods",
-    "config",
-    "resourcepacks"
+    "mods"
   ],
   "recommendedRam": 6,
-  "files": [],
-  "fabric": "latest",
+  "files": [
+    {
+      "path": "config/CatoAPI/catoapi.json",
+      "name": "catoapi.json",
+      "sha1": "3c2642c9b7b636b1130360c0256ed028c3fe0a1d",
+      "size": 41,
+      "required": true
+    },
+    {
+      "path": "config/axiom/.axiom.json.backup",
+      "name": ".axiom.json.backup",
+      "sha1": "c3baa3c359d5c1b4444904d1e0c0f49df13942da",
+      "size": 9673,
+      "required": true
+    },
+    {
+      "path": "config/axiom/axiom.json",
+      "name": "axiom.json",
+      "sha1": "c3baa3c359d5c1b4444904d1e0c0f49df13942da",
+      "size": 9673,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/.axiom_blueprint_ordering",
+      "name": ".axiom_blueprint_ordering",
+      "sha1": "ebb9387c88d87f6a2365c34f1c126af8f138e720",
+      "size": 4402,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_1.bp",
+      "name": "bear_1.bp",
+      "sha1": "5829083fc5944dba51d1461d1caaea587ca85f0e",
+      "size": 17249,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_2.bp",
+      "name": "bear_2.bp",
+      "sha1": "d28caebfe8647f8f49ab7b0398d54a04bfd84c45",
+      "size": 15990,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_3.bp",
+      "name": "bear_3.bp",
+      "sha1": "0d412bbadb129a8641ed84d8cf68d1596ff451b1",
+      "size": 18681,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_4.bp",
+      "name": "bear_4.bp",
+      "sha1": "d99883bd81136d28b261e95aecdb0f86c9f03b65",
+      "size": 17288,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_5.bp",
+      "name": "bear_5.bp",
+      "sha1": "142e36c3c39f3254344c475c7b175b3d1dc6dcb3",
+      "size": 17732,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_6.bp",
+      "name": "bear_6.bp",
+      "sha1": "f77ae916796ff725717513f552980cc5df6c0b03",
+      "size": 17380,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_7.bp",
+      "name": "bear_7.bp",
+      "sha1": "66026cfd1151399d1fe45be76b2ea080d3253398",
+      "size": 16214,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bear_8.bp",
+      "name": "bear_8.bp",
+      "sha1": "db6286165cabfdbf3b80580b63053bce689b2890",
+      "size": 15439,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bell_1.bp",
+      "name": "bell_1.bp",
+      "sha1": "268c4c4ee6749d67c4c6805e6a80f1702e4c1064",
+      "size": 15476,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bell_2.bp",
+      "name": "bell_2.bp",
+      "sha1": "8fafeaef46510549fdd9dd1c025e25936c65f8ef",
+      "size": 18012,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bell_3.bp",
+      "name": "bell_3.bp",
+      "sha1": "c1db53e33a57d86cde84951dae5c46cccca79839",
+      "size": 18238,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bells_1.bp",
+      "name": "bells_1.bp",
+      "sha1": "8c4c16772ec09ba19a704d72da93d1ceeff254e7",
+      "size": 19834,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bells_2.bp",
+      "name": "bells_2.bp",
+      "sha1": "5b696d32d0a48979995d76844eb347ca4e3176cb",
+      "size": 21614,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bells_3.bp",
+      "name": "bells_3.bp",
+      "sha1": "56e6c3894b723d5c8d0f2b029351a6033e786b33",
+      "size": 22045,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_1.bp",
+      "name": "bow_1.bp",
+      "sha1": "4eb89f92017e447dac155e6b401f8813d3126772",
+      "size": 15050,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_10.bp",
+      "name": "bow_10.bp",
+      "sha1": "e866ed51e8b131734f4872c95ed6b0283980307f",
+      "size": 15908,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_11.bp",
+      "name": "bow_11.bp",
+      "sha1": "3be6b1259f0011edcfd2353b7d186b553dd1d1cd",
+      "size": 15304,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_12.bp",
+      "name": "bow_12.bp",
+      "sha1": "dda520e6e2a4a1a3274ea8ff6ead66678d5c3599",
+      "size": 14958,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_2.bp",
+      "name": "bow_2.bp",
+      "sha1": "f938a9f021ac82e7df1a47eca3cb6c03c54f7d3a",
+      "size": 15587,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_3.bp",
+      "name": "bow_3.bp",
+      "sha1": "e1f96c43b01563db12d9ca4e1da1108cffbb5520",
+      "size": 16736,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_4.bp",
+      "name": "bow_4.bp",
+      "sha1": "240adb81a58d0322bdade895b00aa7a2d9ebee3b",
+      "size": 16437,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_5.bp",
+      "name": "bow_5.bp",
+      "sha1": "ba0c9c8205ef53145151fefc8d7c679b866dd975",
+      "size": 16840,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_6.bp",
+      "name": "bow_6.bp",
+      "sha1": "c7bc3b97465567dc36b69c8d8814b2452d12c9ea",
+      "size": 16831,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_7.bp",
+      "name": "bow_7.bp",
+      "sha1": "b89026ad161a7a6c23b7898fa97511740a659e6b",
+      "size": 15847,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_8.bp",
+      "name": "bow_8.bp",
+      "sha1": "cbc27681b243ce0e16a57a28073d13f5bfe9b6bc",
+      "size": 16894,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/bow_9.bp",
+      "name": "bow_9.bp",
+      "sha1": "3c33af9aaa363dbf687039fbe6f25e06f5717d46",
+      "size": 15490,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_1.bp",
+      "name": "candle_1.bp",
+      "sha1": "a7a13d548e277ef34ad975811256423968fed6d2",
+      "size": 19551,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_2.bp",
+      "name": "candle_2.bp",
+      "sha1": "656962e57ec93ae3f6c0675f1d180cc1fa8bb5f5",
+      "size": 16695,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_3.bp",
+      "name": "candle_3.bp",
+      "sha1": "be6daec01b98970dd190a2f602733d625b006ab1",
+      "size": 19737,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_4.bp",
+      "name": "candle_4.bp",
+      "sha1": "39544e85b543c448b824a2bd2bce04e752ca4128",
+      "size": 16902,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_5.bp",
+      "name": "candle_5.bp",
+      "sha1": "bbf6ecdf77963c833663fe6f539cf72ad887de4f",
+      "size": 15535,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_6.bp",
+      "name": "candle_6.bp",
+      "sha1": "23c2dbde32a0c8553180907f3e7eaca2a72be9e3",
+      "size": 12948,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_7.bp",
+      "name": "candle_7.bp",
+      "sha1": "15f703b6932cd5089e49597d15634e422c68c985",
+      "size": 15780,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candle_8.bp",
+      "name": "candle_8.bp",
+      "sha1": "3018fbbfa75f9babf085fd046bbf6f168615b64e",
+      "size": 13090,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_1.bp",
+      "name": "candycane_1.bp",
+      "sha1": "d2f48b9f4b4eacb2d2fb663a84096454ee1c928c",
+      "size": 10659,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_10.bp",
+      "name": "candycane_10.bp",
+      "sha1": "56e94625480850cdf870bdc39c2710e7c1eed4b4",
+      "size": 11481,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_11.bp",
+      "name": "candycane_11.bp",
+      "sha1": "c4d5e942707b3daca49018e7b80dbf86c79571a2",
+      "size": 11566,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_12.bp",
+      "name": "candycane_12.bp",
+      "sha1": "69aad4ba1a82c27b4ee311a33052ea13cc7d86f3",
+      "size": 14089,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_13.bp",
+      "name": "candycane_13.bp",
+      "sha1": "a6f422541268a1785216f2eed3516c4a733c0753",
+      "size": 10383,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_14.bp",
+      "name": "candycane_14.bp",
+      "sha1": "8466fb02dc4d0071a867913c1894c16c5db2e3d5",
+      "size": 10735,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_15.bp",
+      "name": "candycane_15.bp",
+      "sha1": "6d7dd29b629d3f17545226ff855201db66e7b95d",
+      "size": 11084,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_16.bp",
+      "name": "candycane_16.bp",
+      "sha1": "cef561916602975ba8d8650f9511c6917cfb6ab7",
+      "size": 13205,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_2.bp",
+      "name": "candycane_2.bp",
+      "sha1": "4397b6a57befffc5f9bc79fcdb365d11418215e6",
+      "size": 11091,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_3.bp",
+      "name": "candycane_3.bp",
+      "sha1": "6d494941760a0b285e42ecd74393ff0c19782839",
+      "size": 11333,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_4.bp",
+      "name": "candycane_4.bp",
+      "sha1": "e2138ab5f8d34b11a28b17c796a3b7a35994ff08",
+      "size": 13665,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_5.bp",
+      "name": "candycane_5.bp",
+      "sha1": "d499ac38b24cabe92aa6ecd8f7dc7011d7074fee",
+      "size": 11079,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_6.bp",
+      "name": "candycane_6.bp",
+      "sha1": "2e03d7c661bdce8d881d10e30397c6f8d4dbdc8c",
+      "size": 11751,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_7.bp",
+      "name": "candycane_7.bp",
+      "sha1": "2f15490db0e72d8ab2dfa1454fc0109f382b5439",
+      "size": 11751,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_8.bp",
+      "name": "candycane_8.bp",
+      "sha1": "4b4d5718cdaf9a5a260b8265e2d04cb19ada68ea",
+      "size": 14589,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/candycane_9.bp",
+      "name": "candycane_9.bp",
+      "sha1": "d2f76baa0e8796110b8d6ee4be45d7345f641cc3",
+      "size": 10813,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_1.bp",
+      "name": "christmas_lights_1.bp",
+      "sha1": "aa5cee89a0981633a578b48dae90b3b71e5bdd87",
+      "size": 7474,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_2.bp",
+      "name": "christmas_lights_2.bp",
+      "sha1": "e9fb5de52d68659b2b81daddb06cf20968eec913",
+      "size": 8978,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_3.bp",
+      "name": "christmas_lights_3.bp",
+      "sha1": "d3dd35346791e80bfde6dd61fa0261e6cc17b88b",
+      "size": 11574,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_4.bp",
+      "name": "christmas_lights_4.bp",
+      "sha1": "fbae6d574f2dd93f2b794775f79081c7aa9ee47f",
+      "size": 9134,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_5.bp",
+      "name": "christmas_lights_5.bp",
+      "sha1": "8b42671126f455d6853c70622a31f2c06371a521",
+      "size": 5160,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_6.bp",
+      "name": "christmas_lights_6.bp",
+      "sha1": "385dc7ddfd88c99e2ed054db6702828e02be7da9",
+      "size": 6685,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_7.bp",
+      "name": "christmas_lights_7.bp",
+      "sha1": "4c029277599ea05aa981533fdbc314a231e05dbb",
+      "size": 5552,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/christmas_lights_8.bp",
+      "name": "christmas_lights_8.bp",
+      "sha1": "b1d468870e4397b1e28496d94d4133072125ccf6",
+      "size": 7136,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/doll_1.bp",
+      "name": "doll_1.bp",
+      "sha1": "6c423348f1a9edaa5e5aaade2b85dc7429d6f4b6",
+      "size": 14400,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/doll_2.bp",
+      "name": "doll_2.bp",
+      "sha1": "737cf04b47cfbd2b8acd272c246a222e45bd8d2f",
+      "size": 13028,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/doll_3.bp",
+      "name": "doll_3.bp",
+      "sha1": "1ed9d7585fef68bb95b1cf2a3b52b02e9044f1f6",
+      "size": 14471,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/doll_4.bp",
+      "name": "doll_4.bp",
+      "sha1": "16d261aab798f774a121b3b7737699aed99fc164",
+      "size": 12926,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_1.bp",
+      "name": "gingerbread_house_1.bp",
+      "sha1": "3629ba15e3dd5724845f68831498d6607e06d184",
+      "size": 23726,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_10.bp",
+      "name": "gingerbread_house_10.bp",
+      "sha1": "3a7214c0eee20d972eadf4549dbb8cf8a4549abc",
+      "size": 22382,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_11.bp",
+      "name": "gingerbread_house_11.bp",
+      "sha1": "f5f64fbeb7d192b63af6c6b8ec25b122c55c3407",
+      "size": 19646,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_12.bp",
+      "name": "gingerbread_house_12.bp",
+      "sha1": "f3b06c137955a864299fd9d327f7ad2ac061bbf8",
+      "size": 20077,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_13.bp",
+      "name": "gingerbread_house_13.bp",
+      "sha1": "d4ab01e5b784c90ba95d1b1a1fead8745e4e533f",
+      "size": 23314,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_14.bp",
+      "name": "gingerbread_house_14.bp",
+      "sha1": "9e0eeac15386495a64a7233ac845b5afd82d7be9",
+      "size": 22407,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_15.bp",
+      "name": "gingerbread_house_15.bp",
+      "sha1": "90bcc96cfb64a4773c40f067285aa9d3fe82f772",
+      "size": 19805,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_16.bp",
+      "name": "gingerbread_house_16.bp",
+      "sha1": "bddb6578c760f84f09a328b2d07368a3b3cc88f4",
+      "size": 20124,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_2.bp",
+      "name": "gingerbread_house_2.bp",
+      "sha1": "7e3948c661c3f6a64435cb78e89927a7cbd51693",
+      "size": 22781,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_3.bp",
+      "name": "gingerbread_house_3.bp",
+      "sha1": "20ace305521a5e98ce7ee84417a279c91549187a",
+      "size": 20286,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_4.bp",
+      "name": "gingerbread_house_4.bp",
+      "sha1": "4d1e5839a0ed0978e96cd833adb954bf05b36783",
+      "size": 20618,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_5.bp",
+      "name": "gingerbread_house_5.bp",
+      "sha1": "b69b95776d1a0eddc708165217bd7bf5adf09b07",
+      "size": 23737,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_6.bp",
+      "name": "gingerbread_house_6.bp",
+      "sha1": "0c8d6033758d85f62b5f270f49aad9c9d7f660be",
+      "size": 22693,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_7.bp",
+      "name": "gingerbread_house_7.bp",
+      "sha1": "b0e735672470c3abfe69808854c3d510b7ba9f8e",
+      "size": 20382,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_8.bp",
+      "name": "gingerbread_house_8.bp",
+      "sha1": "c75fddbfab79d110dff598631c77475d812ed4ff",
+      "size": 20533,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_house_9.bp",
+      "name": "gingerbread_house_9.bp",
+      "sha1": "9f2225836cf585bff83b91987505b62d72152647",
+      "size": 23335,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_man_1.bp",
+      "name": "gingerbread_man_1.bp",
+      "sha1": "5637124ea9665a2d857b638a82401add12462179",
+      "size": 17915,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_man_2.bp",
+      "name": "gingerbread_man_2.bp",
+      "sha1": "3ad201d4dfbfde1648d0d38e99d7454d4837f900",
+      "size": 16303,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_man_3.bp",
+      "name": "gingerbread_man_3.bp",
+      "sha1": "b44dfbc99ff81bccf5683cee4347ae87092e0dfb",
+      "size": 17940,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/gingerbread_man_4.bp",
+      "name": "gingerbread_man_4.bp",
+      "sha1": "34648cc3439140c3931c2cccdfbbff58f6fdc611",
+      "size": 16341,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_1.bp",
+      "name": "ice_spike_1.bp",
+      "sha1": "6e8e762fb94091d533aef440a4717d98ac230ed7",
+      "size": 19783,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_2.bp",
+      "name": "ice_spike_2.bp",
+      "sha1": "636f5e4381ead464e7c80b4607e573391b156e58",
+      "size": 20114,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_3.bp",
+      "name": "ice_spike_3.bp",
+      "sha1": "0362cdc7a4565a632e35efc9b621ebf862db9001",
+      "size": 15658,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_4.bp",
+      "name": "ice_spike_4.bp",
+      "sha1": "2ae83e15ab22c42bfe6f5ad9d5fe05569eae1ef8",
+      "size": 13459,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_5.bp",
+      "name": "ice_spike_5.bp",
+      "sha1": "3075247be4a8b6c75916d2e46c14102494ebfa40",
+      "size": 16398,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_6.bp",
+      "name": "ice_spike_6.bp",
+      "sha1": "d0072fdc635f78848191e42054e5fe8d4551b056",
+      "size": 12368,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_7.bp",
+      "name": "ice_spike_7.bp",
+      "sha1": "9c6b240e0a5990a8bca1db6634e2e745f35aec6b",
+      "size": 10559,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ice_spike_8.bp",
+      "name": "ice_spike_8.bp",
+      "sha1": "74fa4f2f7ec64a1881f3ecc83bb0988e0ae8ca9c",
+      "size": 9721,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_1.bp",
+      "name": "lantern_1.bp",
+      "sha1": "9b715d792190dfdd9629595a3ec8e5ee77bbaa28",
+      "size": 10307,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_10.bp",
+      "name": "lantern_10.bp",
+      "sha1": "f59789e22e2134119c1355ce3c67d811ada5519e",
+      "size": 13256,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_11.bp",
+      "name": "lantern_11.bp",
+      "sha1": "bfc96e3e53e6e44445b310098ff3557436a416df",
+      "size": 14450,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_12.bp",
+      "name": "lantern_12.bp",
+      "sha1": "c42d5729af1680ec8418e980d2ae96fdc67fd151",
+      "size": 14160,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_13.bp",
+      "name": "lantern_13.bp",
+      "sha1": "a6a18c8a42d7b69992d6ee66bc4db5489bc467be",
+      "size": 14051,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_14.bp",
+      "name": "lantern_14.bp",
+      "sha1": "4c23392b6ac2263ca29f769f7afa98d780ff1ffe",
+      "size": 14473,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_15.bp",
+      "name": "lantern_15.bp",
+      "sha1": "694e8b6a50d8347f49f8367e4c78f310df9a44cd",
+      "size": 15035,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_16.bp",
+      "name": "lantern_16.bp",
+      "sha1": "793c27f8974d7bea458845182418c5e251573103",
+      "size": 15811,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_17.bp",
+      "name": "lantern_17.bp",
+      "sha1": "e66dbbe35fe072a66f8bcea0bc7cdb95ee1ba25a",
+      "size": 13607,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_18.bp",
+      "name": "lantern_18.bp",
+      "sha1": "0276c4cd80524e0f98f5bceb42a0e9025d2c8d22",
+      "size": 12537,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_19.bp",
+      "name": "lantern_19.bp",
+      "sha1": "f417cb41994ec7081199687c82e908090ca2308a",
+      "size": 14240,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_2.bp",
+      "name": "lantern_2.bp",
+      "sha1": "9b2e712fa59bdd2ed9536d8ff7164a4d997b6742",
+      "size": 9520,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_20.bp",
+      "name": "lantern_20.bp",
+      "sha1": "33c10ff905359a61e55f07c6f4984c61210646d3",
+      "size": 13121,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_3.bp",
+      "name": "lantern_3.bp",
+      "sha1": "3c7e6c39fa4cdd5320f93d7ccea30c82627e606d",
+      "size": 10848,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_4.bp",
+      "name": "lantern_4.bp",
+      "sha1": "2e3b5f33fee92f4656fce59a4044217bf6a9b6cb",
+      "size": 9889,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_5.bp",
+      "name": "lantern_5.bp",
+      "sha1": "3a05503c56d2ad87cfaa9a5aeb873a1f8da43000",
+      "size": 7659,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_6.bp",
+      "name": "lantern_6.bp",
+      "sha1": "aa05486cdf58783a9cbdc9131820f9539d8bb9d4",
+      "size": 7652,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_7.bp",
+      "name": "lantern_7.bp",
+      "sha1": "26d55d105fc9b2d9c9ff8dc6c5144088d33aa1cb",
+      "size": 8003,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_8.bp",
+      "name": "lantern_8.bp",
+      "sha1": "b059c761512d1aa331198625bb39e64371a1a6ab",
+      "size": 7623,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lantern_9.bp",
+      "name": "lantern_9.bp",
+      "sha1": "24abb35454154d96385229d69c875cad084d4a3d",
+      "size": 13443,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_1.bp",
+      "name": "lolly_1.bp",
+      "sha1": "ac9573020cb9941f17b17a94433ab9ed7b5cc7b3",
+      "size": 9171,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_10.bp",
+      "name": "lolly_10.bp",
+      "sha1": "f16babe8b3e57aadaab539cbfe04d18567dff049",
+      "size": 9688,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_11.bp",
+      "name": "lolly_11.bp",
+      "sha1": "4d8e356209374d697f19f20be6e55ece99369fc0",
+      "size": 11044,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_12.bp",
+      "name": "lolly_12.bp",
+      "sha1": "6b867c61c92cd8b6694ea8db69bcfb9cdd34e281",
+      "size": 10999,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_13.bp",
+      "name": "lolly_13.bp",
+      "sha1": "d710e1d3f81dbd25b48bffa57b9a8c61a9659410",
+      "size": 8861,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_14.bp",
+      "name": "lolly_14.bp",
+      "sha1": "ed33df6470f3c9655220a4dfac7c455be2a10357",
+      "size": 9155,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_15.bp",
+      "name": "lolly_15.bp",
+      "sha1": "f2399594351105786c4bdfa08834c2a172389320",
+      "size": 10232,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_16.bp",
+      "name": "lolly_16.bp",
+      "sha1": "6731e0190e3f35aef82b7494f29a984884fa0e14",
+      "size": 10230,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_2.bp",
+      "name": "lolly_2.bp",
+      "sha1": "cb6286e6b515b6c75d1c0125f1a3be5860aa5eac",
+      "size": 9546,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_3.bp",
+      "name": "lolly_3.bp",
+      "sha1": "0b437f6e478da6a82c8514718513618d792011c0",
+      "size": 10508,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_4.bp",
+      "name": "lolly_4.bp",
+      "sha1": "e9b8495e6871853cdc3b61754721003f9d1bc5a2",
+      "size": 10716,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_5.bp",
+      "name": "lolly_5.bp",
+      "sha1": "2a6490401e612c2e498617b98ffa8a9ca456a92e",
+      "size": 10038,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_6.bp",
+      "name": "lolly_6.bp",
+      "sha1": "4145ae82e2320e7349ab3df68f4b63afda697d64",
+      "size": 9896,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_7.bp",
+      "name": "lolly_7.bp",
+      "sha1": "05eaf21a06cb65798e13da5b57d1d7a742eaef3b",
+      "size": 11067,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_8.bp",
+      "name": "lolly_8.bp",
+      "sha1": "acba3093d0bacad792f8792132fdeb422d081c2a",
+      "size": 11036,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/lolly_9.bp",
+      "name": "lolly_9.bp",
+      "sha1": "a3786fc47ba2d130d82aa0b513701da5242dcf4a",
+      "size": 9693,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_1.bp",
+      "name": "mistletoe_1.bp",
+      "sha1": "6617d9c072027e03792a1bf880b6dea507433768",
+      "size": 13825,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_2.bp",
+      "name": "mistletoe_2.bp",
+      "sha1": "bb0a0c39430b081bd9d858f3bbd5a41dedde6132",
+      "size": 18694,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_3.bp",
+      "name": "mistletoe_3.bp",
+      "sha1": "e38d0b559ac1237d46cd6ad679131346134a7a6f",
+      "size": 13825,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_4.bp",
+      "name": "mistletoe_4.bp",
+      "sha1": "546a21648984100a3e8db3056eab4c7c9cc990c8",
+      "size": 18690,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_5.bp",
+      "name": "mistletoe_5.bp",
+      "sha1": "1bdf92fb73a9ac0bdbf8ae30ab7700e07b50a75b",
+      "size": 11176,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mistletoe_6.bp",
+      "name": "mistletoe_6.bp",
+      "sha1": "4396acd7a1f16251232f0b6cafc6e22d3c7aaa6c",
+      "size": 15531,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mrs.claus_1.bp",
+      "name": "mrs.claus_1.bp",
+      "sha1": "238c32aa38d4ba0f86f703665400de93fbf8cec2",
+      "size": 14033,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/mrs.claus_2.bp",
+      "name": "mrs.claus_2.bp",
+      "sha1": "5f5e3729384238004bfa0d851a31dd2a71671943",
+      "size": 12787,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/north_pole_1.bp",
+      "name": "north_pole_1.bp",
+      "sha1": "12365dfe0c89b78552cc2ac8e27de6eec26827a6",
+      "size": 9422,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/north_pole_2.bp",
+      "name": "north_pole_2.bp",
+      "sha1": "4ba519cf9ff7801188d6d6a9426448461c219bf1",
+      "size": 8462,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/north_pole_3.bp",
+      "name": "north_pole_3.bp",
+      "sha1": "5d49636df36ceccada2d4924a2bbb5853811b3e7",
+      "size": 10847,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/north_pole_4.bp",
+      "name": "north_pole_4.bp",
+      "sha1": "2043b2b37f82003c1a6156b9f7bdc360041ef58a",
+      "size": 10409,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/nutcracker_1.bp",
+      "name": "nutcracker_1.bp",
+      "sha1": "e8efe09b2446c5f160c0e73148fe585f2855061f",
+      "size": 12854,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/nutcracker_2.bp",
+      "name": "nutcracker_2.bp",
+      "sha1": "690ecf9c26e1c0ab7ec1cc4b367002c0ac063e60",
+      "size": 11227,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/nutcracker_3.bp",
+      "name": "nutcracker_3.bp",
+      "sha1": "bb6738d8db847f5ee988c6c0f1dc5eeb4fa4a22b",
+      "size": 12898,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/nutcracker_4.bp",
+      "name": "nutcracker_4.bp",
+      "sha1": "b6c12622ac94a1124ba3847fc9e2add1c8089122",
+      "size": 11323,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_1.bp",
+      "name": "ornament_1.bp",
+      "sha1": "79d2bc8fc788dd3e00030fe705f6a9087c62b79e",
+      "size": 15538,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_10.bp",
+      "name": "ornament_10.bp",
+      "sha1": "bfc003e748388da3f30ee06bee4774f6997dff07",
+      "size": 10204,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_11.bp",
+      "name": "ornament_11.bp",
+      "sha1": "196fe26672f5339b7360dcdf9f1a06a506cc3001",
+      "size": 10256,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_12.bp",
+      "name": "ornament_12.bp",
+      "sha1": "7ad411455156e58a6c7f20d2b9dc497c372a18f6",
+      "size": 10610,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_13.bp",
+      "name": "ornament_13.bp",
+      "sha1": "135ad7a1ac832edbc517bae0b6b5c4b352ec65fe",
+      "size": 13480,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_14.bp",
+      "name": "ornament_14.bp",
+      "sha1": "b9ae14a0ce1a9c3121f9c2b5788d038e0c767404",
+      "size": 13999,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_15.bp",
+      "name": "ornament_15.bp",
+      "sha1": "8fa3d0f6a6633f4c95344fb3505310bdebd9f45f",
+      "size": 14422,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_16.bp",
+      "name": "ornament_16.bp",
+      "sha1": "4509d8b7b443cd427fbce6ecf4d7152eda9b0156",
+      "size": 14652,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_17.bp",
+      "name": "ornament_17.bp",
+      "sha1": "fddaaf2fc39e1c988a90360a4002958e068b8c7e",
+      "size": 14061,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_18.bp",
+      "name": "ornament_18.bp",
+      "sha1": "b37bc93caa6bf09013f5ffc36a5674b9273a2e3e",
+      "size": 14485,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_19.bp",
+      "name": "ornament_19.bp",
+      "sha1": "bf6d7a10112c19c0ce3f81b992d533e5611dfe94",
+      "size": 14597,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_2.bp",
+      "name": "ornament_2.bp",
+      "sha1": "2183559ef35c8c7ce1a4db77e34fa41d61ee4fcb",
+      "size": 16068,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_20.bp",
+      "name": "ornament_20.bp",
+      "sha1": "14ffa09858f30cc51e096d809b8113dcdec6864b",
+      "size": 14783,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_21.bp",
+      "name": "ornament_21.bp",
+      "sha1": "db1c48523a0a0674a8e1979dd34c04bc8e7be35d",
+      "size": 12237,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_22.bp",
+      "name": "ornament_22.bp",
+      "sha1": "50ab2605848d427398239090f285fd1c5716a06d",
+      "size": 8565,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_23.bp",
+      "name": "ornament_23.bp",
+      "sha1": "e66245bb9b3d29e0018bb484d47e18aec6a48629",
+      "size": 8203,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_24.bp",
+      "name": "ornament_24.bp",
+      "sha1": "c2d69435db7c144756c03b68606ccb4b6ab327a9",
+      "size": 8426,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_3.bp",
+      "name": "ornament_3.bp",
+      "sha1": "5c4ed691e5f8131abd1796b38e9f79c8d249567f",
+      "size": 16256,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_4.bp",
+      "name": "ornament_4.bp",
+      "sha1": "b0785509805e3c5b09a3038f195ef3794d82fe50",
+      "size": 17411,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_5.bp",
+      "name": "ornament_5.bp",
+      "sha1": "136ef0b1b883aaaad436cd7c7ba41f0dba157a46",
+      "size": 16033,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_6.bp",
+      "name": "ornament_6.bp",
+      "sha1": "b1b795807ffdfef9d8b5b140816c553e0119d69f",
+      "size": 16248,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_7.bp",
+      "name": "ornament_7.bp",
+      "sha1": "8908b3bc74087aee66313da3eb1050512535f91f",
+      "size": 16119,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_8.bp",
+      "name": "ornament_8.bp",
+      "sha1": "6a6455438337c37bac3e09172ad06c154005aac9",
+      "size": 16515,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/ornament_9.bp",
+      "name": "ornament_9.bp",
+      "sha1": "4e6cc2a7c74f3aab24adf36a1194cfcfe5902778",
+      "size": 12896,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/penguin_1.bp",
+      "name": "penguin_1.bp",
+      "sha1": "eb28be42ed621142aa68c752da2261e6b7ef4cd3",
+      "size": 15889,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/penguin_2.bp",
+      "name": "penguin_2.bp",
+      "sha1": "ad15abf80602b53d84672ec72c0eac878819b15a",
+      "size": 16124,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_1.bp",
+      "name": "present_1.bp",
+      "sha1": "c31fd2076719ebd85a143e4fbd2e9e0968a8c278",
+      "size": 15866,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_10.bp",
+      "name": "present_10.bp",
+      "sha1": "340bbd5ceb4474931b95b8970c3248d46bd5620c",
+      "size": 17771,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_11.bp",
+      "name": "present_11.bp",
+      "sha1": "ac4ac934397422814673853fd2d1107467df63a8",
+      "size": 17682,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_12.bp",
+      "name": "present_12.bp",
+      "sha1": "c98785fe6ff19d3638d67cab9a01920c2525bbc6",
+      "size": 18795,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_13.bp",
+      "name": "present_13.bp",
+      "sha1": "5c364d310074a4229fa1ce1443592e6b371f18b4",
+      "size": 17396,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_14.bp",
+      "name": "present_14.bp",
+      "sha1": "cab1a227b06e1012cd9c29462ac222b451d335e6",
+      "size": 16427,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_15.bp",
+      "name": "present_15.bp",
+      "sha1": "abf3cb62cb27a0fe4814c44c57d5829ce4faa8be",
+      "size": 16841,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_16.bp",
+      "name": "present_16.bp",
+      "sha1": "e5ce42bf2251cbf023d4d6ea3fd99dc5ceeaa257",
+      "size": 17240,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_17.bp",
+      "name": "present_17.bp",
+      "sha1": "479942a7d466785b831a086b8948a325df05f5ed",
+      "size": 18499,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_18.bp",
+      "name": "present_18.bp",
+      "sha1": "291e10e0d400b51b664623d7236de64e4122646c",
+      "size": 17338,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_19.bp",
+      "name": "present_19.bp",
+      "sha1": "8eabec63710f0c83859acfc2fe634656dc0fccf7",
+      "size": 17683,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_2.bp",
+      "name": "present_2.bp",
+      "sha1": "6675282132c4242a7ce4d993376f029c5ee5f5a5",
+      "size": 16938,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_20.bp",
+      "name": "present_20.bp",
+      "sha1": "1a3ef5e0f9933d341aa5605a263ce102310d3e90",
+      "size": 17652,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_21.bp",
+      "name": "present_21.bp",
+      "sha1": "5e7c9413248f1953f399f128ff97a6ffee40deac",
+      "size": 16739,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_22.bp",
+      "name": "present_22.bp",
+      "sha1": "f1c3146478c1feab07b173e347f3509b4e054e87",
+      "size": 17242,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_23.bp",
+      "name": "present_23.bp",
+      "sha1": "a11ecf4c0c518739eef25b79866216d51ca1a8ce",
+      "size": 16397,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_24.bp",
+      "name": "present_24.bp",
+      "sha1": "671f0edf6bba9352ed360e6b809f2ce95f1bf97d",
+      "size": 17541,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_25.bp",
+      "name": "present_25.bp",
+      "sha1": "9204570ba01e7fc47b00b18e02172f23883664d1",
+      "size": 17232,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_26.bp",
+      "name": "present_26.bp",
+      "sha1": "d124acf9f6c810cc5faa7f4729fbcfff4b146897",
+      "size": 19262,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_27.bp",
+      "name": "present_27.bp",
+      "sha1": "440ef6ccce37b1b87b01febcd6eed549143a5ccd",
+      "size": 19738,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_28.bp",
+      "name": "present_28.bp",
+      "sha1": "4a057ac76730728324359b17a3525755e4a0c684",
+      "size": 19432,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_29.bp",
+      "name": "present_29.bp",
+      "sha1": "050fbb5c0035a7aa05e825eac53256c06cf78309",
+      "size": 19530,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_3.bp",
+      "name": "present_3.bp",
+      "sha1": "62ba37382f261fa39047606e1018f377bf367bce",
+      "size": 16008,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_30.bp",
+      "name": "present_30.bp",
+      "sha1": "6328caec46af5fac8ed4a19cdefce01faa4a37cf",
+      "size": 19477,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_4.bp",
+      "name": "present_4.bp",
+      "sha1": "beb09d853ca46f35366236d132f8ad9fcb84fdee",
+      "size": 16469,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_5.bp",
+      "name": "present_5.bp",
+      "sha1": "f891778fee37f57e4cfe42e35d394256724be5de",
+      "size": 16481,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_6.bp",
+      "name": "present_6.bp",
+      "sha1": "342c9e995cba56a151e3e9e12adcd199fb501092",
+      "size": 16867,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_7.bp",
+      "name": "present_7.bp",
+      "sha1": "2970c0ff6f6cbce34a551c5ff43f8aaf4400a26a",
+      "size": 17715,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_8.bp",
+      "name": "present_8.bp",
+      "sha1": "2b8a3f1533ca9d413c5c0caedf185adc75407bf4",
+      "size": 15605,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/present_9.bp",
+      "name": "present_9.bp",
+      "sha1": "a12c1897e3803d35adb500ca578cc9b25f8bb705",
+      "size": 16322,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_1.bp",
+      "name": "presents_1.bp",
+      "sha1": "9ab1aca42420c9228a3d6e571adf6f1b9f530f9f",
+      "size": 17045,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_10.bp",
+      "name": "presents_10.bp",
+      "sha1": "fbd4d8f16eb731918b9401fbf15c6c424b2daf40",
+      "size": 19399,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_2.bp",
+      "name": "presents_2.bp",
+      "sha1": "ce13f6959777fdeb50d6a6f2b52ae4e643bc05e4",
+      "size": 17251,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_3.bp",
+      "name": "presents_3.bp",
+      "sha1": "a1bcf79e47f9e747d6f50aca823d0964a0cbb7f6",
+      "size": 17045,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_4.bp",
+      "name": "presents_4.bp",
+      "sha1": "b840e8494fc86dc50b4090ee83b1d01c9f8b61f2",
+      "size": 16707,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_5.bp",
+      "name": "presents_5.bp",
+      "sha1": "e48482dd3e4dccedb6be2831335939ce49ab895e",
+      "size": 17219,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_6.bp",
+      "name": "presents_6.bp",
+      "sha1": "0798db46d416df7a3d6eed61c3b3c116051ecf4b",
+      "size": 19974,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_7.bp",
+      "name": "presents_7.bp",
+      "sha1": "ff10722f47b66b7244c676dfab55bf2bc9faa13b",
+      "size": 19177,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_8.bp",
+      "name": "presents_8.bp",
+      "sha1": "f1d379f60e79c471c63bf07e087a570607eab0f4",
+      "size": 19933,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/presents_9.bp",
+      "name": "presents_9.bp",
+      "sha1": "50ed4a60e167c606163aade8fcd767cec8d8f2ae",
+      "size": 18438,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/reindeer_1.bp",
+      "name": "reindeer_1.bp",
+      "sha1": "b7f32fcca5d14b2e17617d850b7897bd111386c6",
+      "size": 18212,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/reindeer_2.bp",
+      "name": "reindeer_2.bp",
+      "sha1": "bd81bf1ccaba9b008e3a0b5248bf068069cebe7c",
+      "size": 15330,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/reindeer_3.bp",
+      "name": "reindeer_3.bp",
+      "sha1": "6e16d31ae9b3602828b83e64c38c6fbca9699ecc",
+      "size": 15315,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/reindeer_4.bp",
+      "name": "reindeer_4.bp",
+      "sha1": "9efa65c15a2e795f63f555b9f3858fc52e777fca",
+      "size": 12839,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_1.bp",
+      "name": "santa_1.bp",
+      "sha1": "302b2333f23526a9418e7bc2826fa1c99fbf8c5e",
+      "size": 16122,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_2.bp",
+      "name": "santa_2.bp",
+      "sha1": "a3f8a883af673b4c32fae4b282c2dd9325a8a1bc",
+      "size": 13176,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_hat_1.bp",
+      "name": "santa_hat_1.bp",
+      "sha1": "8f9c0f0d0d8cff96d937275314a030a275c455f9",
+      "size": 19206,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_hat_2.bp",
+      "name": "santa_hat_2.bp",
+      "sha1": "b392fc159fa4a36a24c194acd39e1dab9e9c976b",
+      "size": 15949,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_hat_3.bp",
+      "name": "santa_hat_3.bp",
+      "sha1": "89e0170dfc1fab504c256ecd0df006e8b6e68fa9",
+      "size": 18989,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/santa_hat_4.bp",
+      "name": "santa_hat_4.bp",
+      "sha1": "00cdbb3176c2edb2a666dacee99efe227ca0fe94",
+      "size": 15696,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_1.bp",
+      "name": "snowflake_1.bp",
+      "sha1": "d8cb34c7bb6d15e3bf3b9b36ccb661d46921700e",
+      "size": 14403,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_10.bp",
+      "name": "snowflake_10.bp",
+      "sha1": "7accb6f74914981e5dbc7a02b0b66879e0c1e068",
+      "size": 11790,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_11.bp",
+      "name": "snowflake_11.bp",
+      "sha1": "9b134283e3017a1ea4c3e6ad73fafbb717a7e017",
+      "size": 9322,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_12.bp",
+      "name": "snowflake_12.bp",
+      "sha1": "6136c3ce0bbbf089a5852399fdcc9ff64e88db60",
+      "size": 9640,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_13.bp",
+      "name": "snowflake_13.bp",
+      "sha1": "8c86f695b2f743ef57a94e604b54f9a6f9d0e00a",
+      "size": 16176,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_14.bp",
+      "name": "snowflake_14.bp",
+      "sha1": "6681a1aa2f619a55fc730fc5f298dbcbafb88546",
+      "size": 15090,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_15.bp",
+      "name": "snowflake_15.bp",
+      "sha1": "4ed227a5be321959551c39e31ead3f0089db4a07",
+      "size": 14010,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_16.bp",
+      "name": "snowflake_16.bp",
+      "sha1": "6251ffd392f74166eeb5e266d914f0264195e449",
+      "size": 16968,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_17.bp",
+      "name": "snowflake_17.bp",
+      "sha1": "26511417613310056cd4435becd08e4312af32a2",
+      "size": 15749,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_18.bp",
+      "name": "snowflake_18.bp",
+      "sha1": "f4bd62a58ae1d4f89d6f165c7a8320fe0f05b5dd",
+      "size": 14209,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_19.bp",
+      "name": "snowflake_19.bp",
+      "sha1": "499bb4b6c6b64386ade988a051977c1d2361d57a",
+      "size": 14726,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_2.bp",
+      "name": "snowflake_2.bp",
+      "sha1": "4a9b1ee7f3a37b13ed2bf32a682a1636c5c4db84",
+      "size": 13934,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_20.bp",
+      "name": "snowflake_20.bp",
+      "sha1": "2664e196970fc655d0db817d61a716e26004c682",
+      "size": 14008,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_21.bp",
+      "name": "snowflake_21.bp",
+      "sha1": "25aba18d6b84671a60960c8543f5c3e6c2ebbda4",
+      "size": 13668,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_22.bp",
+      "name": "snowflake_22.bp",
+      "sha1": "91de028629e7c274c43dba409b93503893617b01",
+      "size": 14496,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_23.bp",
+      "name": "snowflake_23.bp",
+      "sha1": "2614dd510e54a4d1c5d815d9f43ebe50e9fc97d7",
+      "size": 11616,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_24.bp",
+      "name": "snowflake_24.bp",
+      "sha1": "f2d3b2774e5310ea563d7abe944c41ec5ea2963c",
+      "size": 12282,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_3.bp",
+      "name": "snowflake_3.bp",
+      "sha1": "e160e86fcfb6467b104351942839ec97c7df1e2b",
+      "size": 12990,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_4.bp",
+      "name": "snowflake_4.bp",
+      "sha1": "dcc6584d8c76ef879ede68f184d090a6f2e8ab39",
+      "size": 14980,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_5.bp",
+      "name": "snowflake_5.bp",
+      "sha1": "4407946a6ee108d183e504c9089efa30d7c62b7c",
+      "size": 14165,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_6.bp",
+      "name": "snowflake_6.bp",
+      "sha1": "4b8a6a66b5b29d999f9907cf4e8b39b66487c764",
+      "size": 11895,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_7.bp",
+      "name": "snowflake_7.bp",
+      "sha1": "a21aedfd056ccff5861a39b05308414f896e20e1",
+      "size": 12880,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_8.bp",
+      "name": "snowflake_8.bp",
+      "sha1": "3a3ede0b65e38cb19afe72c08408e6456bc4874d",
+      "size": 10817,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflake_9.bp",
+      "name": "snowflake_9.bp",
+      "sha1": "d22e8c422ab798842adeff3b949c72ea134f084f",
+      "size": 11292,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_1.bp",
+      "name": "snowflakes_1.bp",
+      "sha1": "8ae95bc0ba9c06ea8f337437d2fc1159c0d56a83",
+      "size": 12345,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_2.bp",
+      "name": "snowflakes_2.bp",
+      "sha1": "b2b3b8ab2cf1be0695e85f0343d58a0cc71177c9",
+      "size": 14312,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_3.bp",
+      "name": "snowflakes_3.bp",
+      "sha1": "4099c9ea6172a4658d4aa1890769e8a6cc9c425f",
+      "size": 14026,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_4.bp",
+      "name": "snowflakes_4.bp",
+      "sha1": "addff262aa196713a2bff0c29b9542242bc15a27",
+      "size": 14483,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_5.bp",
+      "name": "snowflakes_5.bp",
+      "sha1": "19eea035051dbe9eadbe9084fd913d9187d92c3c",
+      "size": 13068,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_6.bp",
+      "name": "snowflakes_6.bp",
+      "sha1": "8fd939b0182dec4e0ec64e6ef249ba10c0dedb5f",
+      "size": 15499,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_7.bp",
+      "name": "snowflakes_7.bp",
+      "sha1": "542881834600c6d5323a3b1e9a76d76c1884f052",
+      "size": 17124,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowflakes_8.bp",
+      "name": "snowflakes_8.bp",
+      "sha1": "d3175654d1dd9ec4d66e9ce8a2b1556cb1e00637",
+      "size": 15415,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowglobe_1.bp",
+      "name": "snowglobe_1.bp",
+      "sha1": "75510c874ba38646233050bf873b9b26883b8310",
+      "size": 21785,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowglobe_2.bp",
+      "name": "snowglobe_2.bp",
+      "sha1": "9937e20c89eae757d642d8ab977ce8bf955e4c70",
+      "size": 20383,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowglobe_3.bp",
+      "name": "snowglobe_3.bp",
+      "sha1": "50ca5400726a05dd460764d3b2442c294ef20e3b",
+      "size": 22582,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowglobe_4.bp",
+      "name": "snowglobe_4.bp",
+      "sha1": "fb09af70e05dfa2eae000c3e68ab5b0bf2eae569",
+      "size": 21172,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_1.bp",
+      "name": "snowman_1.bp",
+      "sha1": "c191eeef21db88f4d9f372933e2dc9eb72269fab",
+      "size": 15835,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_2.bp",
+      "name": "snowman_2.bp",
+      "sha1": "b8d6b7458161639fad87471c88201f3877d39a9b",
+      "size": 13162,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_3.bp",
+      "name": "snowman_3.bp",
+      "sha1": "57513f56d2c1e32b8412ab245d87aefbb049697f",
+      "size": 16863,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_4.bp",
+      "name": "snowman_4.bp",
+      "sha1": "3f88f52d780d1f58722a6f241e55005358de7bd2",
+      "size": 14495,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_5.bp",
+      "name": "snowman_5.bp",
+      "sha1": "df13c8c54a415deca9a24af30acef807c2872258",
+      "size": 15601,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_6.bp",
+      "name": "snowman_6.bp",
+      "sha1": "b0bb4a2b61c93d7f72040dd0cac13fb21249d43e",
+      "size": 14365,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_7.bp",
+      "name": "snowman_7.bp",
+      "sha1": "824d4fbcf23351da8b04bd063daf2612a9ae5b29",
+      "size": 15711,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/snowman_8.bp",
+      "name": "snowman_8.bp",
+      "sha1": "47429bc3c59f9b3cd210627ed868a41e609598df",
+      "size": 17445,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_1.bp",
+      "name": "stocking_1.bp",
+      "sha1": "4ef84fbb37e47b7535651650dc0b9148668aaafc",
+      "size": 11755,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_10.bp",
+      "name": "stocking_10.bp",
+      "sha1": "642fecb4a5d48f7395a5ce0978b2f92dccda90dd",
+      "size": 13804,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_11.bp",
+      "name": "stocking_11.bp",
+      "sha1": "0e73d2bd5dc9be3523e9c2e230b767f75773f586",
+      "size": 13778,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_12.bp",
+      "name": "stocking_12.bp",
+      "sha1": "36327a8e40192d705aa4e52728518ddbf212d8f8",
+      "size": 13531,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_2.bp",
+      "name": "stocking_2.bp",
+      "sha1": "d853ed485f61f05c95eaa771bf616047f4774810",
+      "size": 13026,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_3.bp",
+      "name": "stocking_3.bp",
+      "sha1": "5dde775f02eec7041fa970101f62a193cd3b36ff",
+      "size": 12078,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_4.bp",
+      "name": "stocking_4.bp",
+      "sha1": "e8897cd4731938bb2574d1657e49d09b4361a966",
+      "size": 13482,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_5.bp",
+      "name": "stocking_5.bp",
+      "sha1": "d0e5ccfabc1dc847fa752546269d23e8a2b9893b",
+      "size": 12799,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_6.bp",
+      "name": "stocking_6.bp",
+      "sha1": "6ae1764bcab1c6ecb5bc3edab2a7361d3d72ba92",
+      "size": 13286,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_7.bp",
+      "name": "stocking_7.bp",
+      "sha1": "b5ee14e0290bce584c53f5882af5ef1427ec3df4",
+      "size": 12731,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_8.bp",
+      "name": "stocking_8.bp",
+      "sha1": "25d7f0fc53d4e35073fe7b2f983618aa17aec543",
+      "size": 13454,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/stocking_9.bp",
+      "name": "stocking_9.bp",
+      "sha1": "67f8265fddcdf09db490726bc03eb9caf56a9e83",
+      "size": 13281,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/train_1.bp",
+      "name": "train_1.bp",
+      "sha1": "d9fa7b86c0234b169eda242f23cbd5df4c88ae38",
+      "size": 9406,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/train_2.bp",
+      "name": "train_2.bp",
+      "sha1": "90c361461541d9f13cd016a979fb13091bd98bd4",
+      "size": 10409,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/train_3.bp",
+      "name": "train_3.bp",
+      "sha1": "376f537776540c5d198a9bfe2e159d27c37ec74a",
+      "size": 9501,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/train_4.bp",
+      "name": "train_4.bp",
+      "sha1": "8c0e1a7018b6c1785a0b6314260c33803d90e98a",
+      "size": 10513,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_1.bp",
+      "name": "tree_1.bp",
+      "sha1": "a3bda6a230edd67bc26eff5c54b412520246fe4c",
+      "size": 19535,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_10.bp",
+      "name": "tree_10.bp",
+      "sha1": "2330fb21c0d3a073f9f4060cca5df0817c3e1211",
+      "size": 30122,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_11.bp",
+      "name": "tree_11.bp",
+      "sha1": "b68910c56fe98b16cf396dd7d265cb39e30210c8",
+      "size": 25235,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_12.bp",
+      "name": "tree_12.bp",
+      "sha1": "77af00e3b29cfddb49b658f22a91a5ab5d6b2d19",
+      "size": 28220,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_13.bp",
+      "name": "tree_13.bp",
+      "sha1": "45c6e4fc8fc26fc70c6ba611ed2d4e7384e6402f",
+      "size": 20812,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_14.bp",
+      "name": "tree_14.bp",
+      "sha1": "a5c31b5e08700561a58ad36c879d2361c2f291e0",
+      "size": 20580,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_15.bp",
+      "name": "tree_15.bp",
+      "sha1": "1dc575790e9f7163e2cf64583d0518aed817ab3d",
+      "size": 16159,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_16.bp",
+      "name": "tree_16.bp",
+      "sha1": "6b51c9db28c3fafbf37e36746f3b9969c4e84e69",
+      "size": 16805,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_17.bp",
+      "name": "tree_17.bp",
+      "sha1": "5b376093d7674e4dc7f36ed86fbf05ffa008a3c4",
+      "size": 14517,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_18.bp",
+      "name": "tree_18.bp",
+      "sha1": "ae43e66ae2521249fe41b7a99629936ea6edf231",
+      "size": 15142,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_19.bp",
+      "name": "tree_19.bp",
+      "sha1": "5949f1fe7719e000ba2c628e6fde6b88b8eddb52",
+      "size": 30345,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_2.bp",
+      "name": "tree_2.bp",
+      "sha1": "47b87ad0f14dd4e82c85a60d778e70a2945d7d43",
+      "size": 16473,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_20.bp",
+      "name": "tree_20.bp",
+      "sha1": "88f63b90218be694ebf577f20304567cefbe9884",
+      "size": 25346,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_21.bp",
+      "name": "tree_21.bp",
+      "sha1": "9863457c21c7b2ca9f0cf08a96b532b9dd627e34",
+      "size": 27978,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_22.bp",
+      "name": "tree_22.bp",
+      "sha1": "17635468ed5c0f081a2d034a0c4dfad507c34f09",
+      "size": 20713,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_23.bp",
+      "name": "tree_23.bp",
+      "sha1": "3345402ad8949f823209673a5f66b77c44c94733",
+      "size": 20665,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_24.bp",
+      "name": "tree_24.bp",
+      "sha1": "74da78b7883f34b08d1abfddd6f4d2f8f40da1d7",
+      "size": 16073,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_25.bp",
+      "name": "tree_25.bp",
+      "sha1": "fef33b94bddb31a5749409bf30ad4b9bb71f0b13",
+      "size": 16725,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_26.bp",
+      "name": "tree_26.bp",
+      "sha1": "3c6a5fe2f1fff7a7f69e84a5d6c98bad306e7a02",
+      "size": 14345,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_27.bp",
+      "name": "tree_27.bp",
+      "sha1": "84757507b143497e0c6d1b665bec58b0e9e9d715",
+      "size": 14817,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_3.bp",
+      "name": "tree_3.bp",
+      "sha1": "f908681b01e95c5b51c4cd36d5adb0c8f83492d5",
+      "size": 16461,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_4.bp",
+      "name": "tree_4.bp",
+      "sha1": "b82638ac35ebd215224f42bd378ef3c74741d865",
+      "size": 15077,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_5.bp",
+      "name": "tree_5.bp",
+      "sha1": "67d002dc809e8cb95bcead8c062018a4959ac0c7",
+      "size": 15691,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_6.bp",
+      "name": "tree_6.bp",
+      "sha1": "e1ea4281b3200ce8891d89e42e43fb909fc0189c",
+      "size": 13423,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_7.bp",
+      "name": "tree_7.bp",
+      "sha1": "a34755045b496e22ac54ad9103a3c0a49a94b635",
+      "size": 15089,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_8.bp",
+      "name": "tree_8.bp",
+      "sha1": "a8752d37f7eab8c2bf9dd5cc4d1098771547afd4",
+      "size": 13224,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/tree_9.bp",
+      "name": "tree_9.bp",
+      "sha1": "1a9045fe0bcbf83257290bb69e4b782053c66c4b",
+      "size": 14804,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_1.bp",
+      "name": "wreath_1.bp",
+      "sha1": "eecfcb9bd109c4dd80d9acae4feb22ea53ed30b4",
+      "size": 27551,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_2.bp",
+      "name": "wreath_2.bp",
+      "sha1": "142a94f4f27f21ed686e172f6bd0fde38249a15a",
+      "size": 25414,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_3.bp",
+      "name": "wreath_3.bp",
+      "sha1": "a6589c93bb851576f416b43e192013f6f7d656a2",
+      "size": 26759,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_4.bp",
+      "name": "wreath_4.bp",
+      "sha1": "2e88d842f43bc459422c6d76c6ee4508ed2e4b47",
+      "size": 22936,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_5.bp",
+      "name": "wreath_5.bp",
+      "sha1": "afcc96a67ba0444b9cf5b31429ed36a66ee78794",
+      "size": 26817,
+      "required": true
+    },
+    {
+      "path": "config/axiom/blueprints/Christmas Blueprints/wreath_6.bp",
+      "name": "wreath_6.bp",
+      "sha1": "641f646b1b89f1fb761a8599866be52506a13bb7",
+      "size": 23163,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/.created_default_heightmaps",
+      "name": ".created_default_heightmaps",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/dunes/cross.png",
+      "name": "cross.png",
+      "sha1": "2f86fff22a6a1a8463258e08f76ab1764c64fcf0",
+      "size": 18593,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/dunes/simple_100.png",
+      "name": "simple_100.png",
+      "sha1": "14e79def280672b7738ec3bd6d46efba5a1f7c88",
+      "size": 16827,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/dunes/simple_25.png",
+      "name": "simple_25.png",
+      "sha1": "68229edd203c7710d563fd64a6dc01649cc7cb83",
+      "size": 10818,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/dunes/simple_50.png",
+      "name": "simple_50.png",
+      "sha1": "01687f2a0580a56f4b33efa332428179b8c03af5",
+      "size": 13375,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/geometric/clover.png",
+      "name": "clover.png",
+      "sha1": "37a84f97d4c596ee0fd6d4cae7b6cae8e7d5ab0c",
+      "size": 2648,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/geometric/semicircle.png",
+      "name": "semicircle.png",
+      "sha1": "da4632ef5d582c62e3ae6b668e82bf4e009725df",
+      "size": 1454,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/geometric/square.png",
+      "name": "square.png",
+      "sha1": "7acb05aec9c523149a76a06a4f0d26d35465d992",
+      "size": 369,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/geometric/triangle.png",
+      "name": "triangle.png",
+      "sha1": "1061d13e04516ad38ca39938da075ac7e079e51f",
+      "size": 1300,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/cells.png",
+      "name": "cells.png",
+      "sha1": "c4a93ffab672f17764748fe4e2a4783f9c89aaaf",
+      "size": 16090,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/cloudy.png",
+      "name": "cloudy.png",
+      "sha1": "8da286b8ec2ce0ac65001c5858765bf20325f534",
+      "size": 11488,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/cubism.png",
+      "name": "cubism.png",
+      "sha1": "2809d117cd9425ddd0acfdcab437d0740e34cd04",
+      "size": 20571,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/rocky.png",
+      "name": "rocky.png",
+      "sha1": "f837bff485abf237b9ed7ffb27ea19eea7d16f44",
+      "size": 16165,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/smoke.png",
+      "name": "smoke.png",
+      "sha1": "a8bb1eb5e0786c99fa00c36d646f1637914b6619",
+      "size": 14555,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/procedural/swirl.png",
+      "name": "swirl.png",
+      "sha1": "08ecd746de7198bf21b9ae5c8fe76f7aeab7ff77",
+      "size": 13454,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/california_gulf.png",
+      "name": "california_gulf.png",
+      "sha1": "c9df742d7cf7337ebf40361dce941149053e8e69",
+      "size": 18254,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/cerro_nevado.png",
+      "name": "cerro_nevado.png",
+      "sha1": "a92148bdbb6677b23c10d9b087193d00d9cd6d6c",
+      "size": 6812,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/gunung_agung.png",
+      "name": "gunung_agung.png",
+      "sha1": "667084a22875263efa1b09ecc9cc2be8495d2c5c",
+      "size": 18351,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/hawassa.png",
+      "name": "hawassa.png",
+      "sha1": "b8515be8f5daf107d21268739044e4033904187f",
+      "size": 15057,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/matterhorn.png",
+      "name": "matterhorn.png",
+      "sha1": "09b6f61fbdfc6bca73c34847ca453cad3b5e5ea9",
+      "size": 5454,
+      "required": true
+    },
+    {
+      "path": "config/axiom/heightmaps/realworld/pico_de_tancitaro.png",
+      "name": "pico_de_tancitaro.png",
+      "sha1": "b58882d2108b23680a5ffc659a47e1b8a724291c",
+      "size": 19711,
+      "required": true
+    },
+    {
+      "path": "config/axiom/imgui.ini",
+      "name": "imgui.ini",
+      "sha1": "81a12f1d1a4ac37bf606478eefefdb1413a09d3a",
+      "size": 2633,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/.defaults",
+      "name": ".defaults",
+      "sha1": "b5d71d2f76835063e13eb05a766a5ac135e0cc4e",
+      "size": 90,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/clear_foliage.nbt",
+      "name": "clear_foliage.nbt",
+      "sha1": "e43793ba6cb48f7a82209cfd0c073814bcdff28d",
+      "size": 295,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/flowers.nbt",
+      "name": "flowers.nbt",
+      "sha1": "7992432d0b86f1619f115b655b01375cbd459fed",
+      "size": 470,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/grass.nbt",
+      "name": "grass.nbt",
+      "sha1": "4b574c1b95ea5a49255696a0b690560882a9310c",
+      "size": 533,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/heart.nbt",
+      "name": "heart.nbt",
+      "sha1": "80a149aee89e39c77788f1acff5ba1c1a442cc4e",
+      "size": 273,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/kelp.nbt",
+      "name": "kelp.nbt",
+      "sha1": "d921d89874d650ea6aa2b8141e7ecbc38fc6f22c",
+      "size": 421,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/leafy_bushes.nbt",
+      "name": "leafy_bushes.nbt",
+      "sha1": "65e37b78aa36f6555ffc31d656ecd09512726943",
+      "size": 603,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/terrain__desert.nbt",
+      "name": "terrain__desert.nbt",
+      "sha1": "4e27c560b255ddc06a296c485fd5cf07ea0d3e61",
+      "size": 450,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/terrain__plains.nbt",
+      "name": "terrain__plains.nbt",
+      "sha1": "001f3850541c1263eba5e7b6a828577b622b9153",
+      "size": 439,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/script_brush/vines.nbt",
+      "name": "vines.nbt",
+      "sha1": "29e3211ebc237ef8600d657bee939fd6e6a3eb61",
+      "size": 249,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/tool_masks/nieve.nbt",
+      "name": "nieve.nbt",
+      "sha1": "0d4b3b50241bc661e97c3d10df11bb2f41a4a266",
+      "size": 125,
+      "required": true
+    },
+    {
+      "path": "config/axiom/tool_presets/tool_masks/pasto.nbt",
+      "name": "pasto.nbt",
+      "sha1": "6e08d7b792f8940048893ce136bb45a1ef931f0e",
+      "size": 80,
+      "required": true
+    },
+    {
+      "path": "config/axiom/translations.zip",
+      "name": "translations.zip",
+      "sha1": "f12fee768d68f4d6cf95c12fdf38e456c3dbedc8",
+      "size": 1197255,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/audio/NavidadIntro.ogg",
+      "name": "NavidadIntro.ogg",
+      "sha1": "3210bb5277490aeac5ebe92e0f3213211a85cf78",
+      "size": 440070,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models.zip",
+      "name": "models.zip",
+      "sha1": "d37961e9ee306dbc3e13b7b4fd9510bc16c13137",
+      "size": 118709,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/elfo/TexturaElfo.png",
+      "name": "TexturaElfo.png",
+      "sha1": "ed50dcba20bc896ec84eb39345753a1dd138f683",
+      "size": 4417,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/elfo/config.json",
+      "name": "config.json",
+      "sha1": "df0747a20aa13bb5bbf9dc41ec2f979943d8c97f",
+      "size": 51,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/elfo/model.bbs.json",
+      "name": "model.bbs.json",
+      "sha1": "151f37427c7e703135f5a01fcd3ef6a93be4c8da",
+      "size": 312327,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/santa.zip",
+      "name": "santa.zip",
+      "sha1": "f37cc8ff32d29598990ab024c7b5925080997b70",
+      "size": 32539,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/santa/README.txt",
+      "name": "README.txt",
+      "sha1": "a74301da93cd719245294a6810c11b0d39d9930b",
+      "size": 521,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/santa/config.json",
+      "name": "config.json",
+      "sha1": "ab8538320dcb2db3ec8f09df20293c7718fbc0b2",
+      "size": 108,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/santa/model.bbs.json",
+      "name": "model.bbs.json",
+      "sha1": "55e9d3da885650e57f57fa794d0c4a2a384cb79d",
+      "size": 31838,
+      "required": true
+    },
+    {
+      "path": "config/bbs/assets/models/santa/santa.png",
+      "name": "santa.png",
+      "sha1": "9a0b75227110a057bd272a81883cb8dc4695a0d8",
+      "size": 26353,
+      "required": true
+    },
+    {
+      "path": "config/bbs/data/films/Prueba1.dat",
+      "name": "Prueba1.dat",
+      "sha1": "d4cb001c680977ead497aa47666f8c7db3ab2ac8",
+      "size": 1590,
+      "required": true
+    },
+    {
+      "path": "config/bbs/data/recent_films.json",
+      "name": "recent_films.json",
+      "sha1": "06b1ab8a62f125930a911f6059a44b5155ac21b0",
+      "size": 11,
+      "required": true
+    },
+    {
+      "path": "config/bbs/movies/2026-12-20_22-05-33.log",
+      "name": "2026-12-20_22-05-33.log",
+      "sha1": "dcb3e87dba5401ea2a3c6e0a21b28499858339a2",
+      "size": 30262,
+      "required": true
+    },
+    {
+      "path": "config/bbs/movies/2026-12-20_22-05-33.mp4",
+      "name": "2026-12-20_22-05-33.mp4",
+      "sha1": "8d1ee2cf5d4ac7f690b34baf857cbc588a80d5f0",
+      "size": 438374,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/bbs.json",
+      "name": "bbs.json",
+      "sha1": "d0275d8ae0e58ded10c2156af6bc28772cd4d5d3",
+      "size": 10236,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/categories.json",
+      "name": "categories.json",
+      "sha1": "946e7a6298c53c60adfa491d9d418ac96d6eb0db",
+      "size": 236,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/converter.log",
+      "name": "converter.log",
+      "sha1": "089f9dae2f4e09083516a404cfcb5b0139728638",
+      "size": 1500,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/keybinds.json",
+      "name": "keybinds.json",
+      "sha1": "432b62d6da6912e14d0f15cd329f8e6d2933d186",
+      "size": 5842,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/recent_models.json",
+      "name": "recent_models.json",
+      "sha1": "2879b0faff8f0c3de85bd54e00c880b2559ab68c",
+      "size": 9,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/sections.json",
+      "name": "sections.json",
+      "sha1": "89c99ce0bde64a5a4cd289cfc8221ccd2a96b979",
+      "size": 349,
+      "required": true
+    },
+    {
+      "path": "config/bbs/settings/selectors.json",
+      "name": "selectors.json",
+      "sha1": "fa7348b7d2345b3b2e320808bd34752a6fc49425",
+      "size": 21,
+      "required": true
+    },
+    {
+      "path": "config/e4mc/e4mc.toml",
+      "name": "e4mc.toml",
+      "sha1": "f0ca8e010d15a954260fc905c2f9a1b9fb50e1c4",
+      "size": 1225,
+      "required": true
+    },
+    {
+      "path": "config/entityculling.json",
+      "name": "entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
+      "size": 2248,
+      "required": true
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "name": "indigo-renderer.properties",
+      "sha1": "1ca393fb08b982274fa8238870e66a02bbcc384d",
+      "size": 290,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/button.png",
+      "name": "button.png",
+      "sha1": "e3c75fb345a706ec7048a2056156009a2dc0fc51",
+      "size": 319,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/button_highlighted.png",
+      "name": "button_highlighted.png",
+      "sha1": "bb3774de6d2341ab7336b7a8f0b1fae8439ee699",
+      "size": 334,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/elultimoregalo.png",
+      "name": "elultimoregalo.png",
+      "sha1": "fb6bee4e3873062bd9e1656e3b6ba9e3468d16a9",
+      "size": 1985356,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/logoelephant.png",
+      "name": "logoelephant.png",
+      "sha1": "0769a8abd1b31cdca1a076befb490fa33ab3182a",
+      "size": 732001,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/menuelephant.mp4",
+      "name": "menuelephant.mp4",
+      "sha1": "ed57293d8b08d5e2b6b0ddc7dd93b41af2b4c0a8",
+      "size": 6459392,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/regalo32x32.icns",
+      "name": "regalo32x32.icns",
+      "sha1": "e607f4cbaff959c482ec496e9ec392c553a4d2f3",
+      "size": 44354,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/regalo_rojo_16x16.png",
+      "name": "regalo_rojo_16x16.png",
+      "sha1": "ca9bbe1cd8e009a7b5bb0b9e6a03cf7a32142ca6",
+      "size": 286,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/regalo_rojo_32x32.png",
+      "name": "regalo_rojo_32x32.png",
+      "sha1": "3f2c17db8d6b8696e68b297cc8a843b4a5112c3a",
+      "size": 792,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/regalologo.png",
+      "name": "regalologo.png",
+      "sha1": "8ab6dc3eea5bb90ddfa3266777d8d08578b4db47",
+      "size": 516796,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/assets/sonidoboton.ogg",
+      "name": "sonidoboton.ogg",
+      "sha1": "7a52eb3c4fee851bbf21c9771dbfaa581af1b85d",
+      "size": 44194,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/audio_element_controller_metas.json",
+      "name": "audio_element_controller_metas.json",
+      "sha1": "14aec23ea50892d9021c469979917daaf8aef07b",
+      "size": 109,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "name": "custom_gui_screens.txt",
+      "sha1": "50b4602527a4e3cfea6016ec001f3b68ace1d65c",
+      "size": 51,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "name": "customizablemenus.txt",
+      "sha1": "c69d0535c00093543bc4fea7e77fccfe4e65c972",
+      "size": 84,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/customization/menuchrismast.txt",
+      "name": "menuchrismast.txt",
+      "sha1": "dc75f7b682b4158f276058f59db4f29042bd26e9",
+      "size": 30694,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "name": "title_screen_layout.txt",
+      "sha1": "0cb56c04e2b2055ca7dd170272fd9616011ed7c3",
+      "size": 62874,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "name": "element_layer_control.lewidget",
+      "sha1": "adc605cf794120522f34a402a4301baf4e59350d",
+      "size": 197,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "name": "legacy_checklist.txt",
+      "sha1": "f1569161a6ad24cc61b02dece317ea16e351ff1e",
+      "size": 42,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "name": "options.txt",
+      "sha1": "67bee0c2effbebcb65fa0241e71aed83c3a82827",
+      "size": 4945,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/profile.json",
+      "name": "profile.json",
+      "sha1": "5f8500574bed5fa1982a21a69624910a98062303",
+      "size": 149,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+      "name": "cherry_blossom.json",
+      "sha1": "9a453a566f041ddbc39e17918acdac90f6eaed38",
+      "size": 9349,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+      "name": "cozy_campfire.json",
+      "sha1": "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e",
+      "size": 9347,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "name": "dark.json",
+      "sha1": "50cf262abee1419409064d3f3cb08771eff71318",
+      "size": 9329,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+      "name": "dark_high_contrast.json",
+      "sha1": "9583fa877b286337557aae3429f91d66682091b7",
+      "size": 9359,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "name": "light.json",
+      "sha1": "5b9e9bc9d4d683584c919bcdae3b75581ae42f60",
+      "size": 9331,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+      "name": "light_high_contrast.json",
+      "sha1": "8a290f6e1a0bdf2be972878e1c134a0c31f4a069",
+      "size": 9361,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+      "name": "pumpkin_soup.json",
+      "sha1": "39c96a61bdeb936b151e38d0050b70abb78e3620",
+      "size": 9345,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/purple_void.json",
+      "name": "purple_void.json",
+      "sha1": "9e38ca299adfe6ab2ad331c6adb80e26ff823da8",
+      "size": 9343,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/spooky_season.json",
+      "name": "spooky_season.json",
+      "sha1": "9fa05d2794bdec26dee5224075c98bd7da9c1a0d",
+      "size": 9347,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "name": "user_variables.db",
+      "sha1": "b41f9d7688944b0d96eaa089a5a5bb74af28d258",
+      "size": 23,
+      "required": true
+    },
+    {
+      "path": "config/fancymenu/video_element_controller_metas.json",
+      "name": "video_element_controller_metas.json",
+      "sha1": "da2335def032aaddc7ae5513778cecee8d1da245",
+      "size": 258,
+      "required": true
+    },
+    {
+      "path": "config/ferritecore.mixin.properties",
+      "name": "ferritecore.mixin.properties",
+      "sha1": "8cec200d99bbe46689cbae8df75d62f4d52f68c1",
+      "size": 1615,
+      "required": true
+    },
+    {
+      "path": "config/firstperson.json",
+      "name": "firstperson.json",
+      "sha1": "55267bb6ab68f555c50522997ff88d3dae99df15",
+      "size": 593,
+      "required": true
+    },
+    {
+      "path": "config/flashback/.flashback.json.backup",
+      "name": ".flashback.json.backup",
+      "sha1": "979aa2b00d8c9d02516e1fcdede448007371d5b6",
+      "size": 2735,
+      "required": true
+    },
+    {
+      "path": "config/flashback/flashback.json",
+      "name": "flashback.json",
+      "sha1": "979aa2b00d8c9d02516e1fcdede448007371d5b6",
+      "size": 2735,
+      "required": true
+    },
+    {
+      "path": "config/flashback/imgui.ini",
+      "name": "imgui.ini",
+      "sha1": "0759888f7ab256221d9530fee47a6c9ddceff734",
+      "size": 932,
+      "required": true
+    },
+    {
+      "path": "config/iris-excluded.json",
+      "name": "iris-excluded.json",
+      "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba",
+      "size": 31,
+      "required": true
+    },
+    {
+      "path": "config/iris.properties",
+      "name": "iris.properties",
+      "sha1": "9065c634ea2be3f50a617705eff12b570f52f6ba",
+      "size": 314,
+      "required": true
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "name": "de_de.local",
+      "sha1": "02adaf2602f1ba03a9352db3d10a6fac3a02aea5",
+      "size": 369,
+      "required": true
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "name": "en_us.local",
+      "sha1": "42badc338e767559db38a67bd3e8020a92000e56",
+      "size": 426,
+      "required": true
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "name": "pl_pl.local",
+      "sha1": "adf2ded54b4952ca83af26a1217e2c5db8ac1429",
+      "size": 313,
+      "required": true
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "name": "pt_br.local",
+      "sha1": "9c324fb4d33106366e6cbb5400c8c34f11539d34",
+      "size": 322,
+      "required": true
+    },
+    {
+      "path": "config/notenoughanimations.json",
+      "name": "notenoughanimations.json",
+      "sha1": "a719a85a70cca760d75ca2bd304f6a802932a683",
+      "size": 3275,
+      "required": true
+    },
+    {
+      "path": "config/punchy/punchy_config.json",
+      "name": "punchy_config.json",
+      "sha1": "5c50310c1011d68f5993462d0937e71c7f3aa6c8",
+      "size": 1412,
+      "required": true
+    },
+    {
+      "path": "config/punchy/triggerable-keybindings.json",
+      "name": "triggerable-keybindings.json",
+      "sha1": "a13c77ee703615d478a8daabcffe04b9f35e8399",
+      "size": 101,
+      "required": true
+    },
+    {
+      "path": "config/punchy_moves/tutorial_seen_v1",
+      "name": "tutorial_seen_v1",
+      "sha1": "9fbafc853fa492a0a820a4509ff9b384a73c21b0",
+      "size": 5,
+      "required": true
+    },
+    {
+      "path": "config/rrp.properties",
+      "name": "rrp.properties",
+      "sha1": "806d4c3a2b6aa77fc015e9d28af8c8350d5cabb8",
+      "size": 149,
+      "required": true
+    },
+    {
+      "path": "config/runiclib.json",
+      "name": "runiclib.json",
+      "sha1": "364b8171be44e793bcdb2591f0f76d3ae1e6c554",
+      "size": 31,
+      "required": true
+    },
+    {
+      "path": "config/skinrestorer/config.json",
+      "name": "config.json",
+      "sha1": "2a889942ea0d4d0ebaa5375698050afff74facf0",
+      "size": 1206,
+      "required": true
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "name": "sodium-fingerprint.json",
+      "sha1": "3568998af6625202ea89add1344894f833751968",
+      "size": 427,
+      "required": true
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "name": "sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c",
+      "size": 258,
+      "required": true
+    },
+    {
+      "path": "config/sodium-options.json",
+      "name": "sodium-options.json",
+      "sha1": "d765f2ae5a5f66d8959683081dcb56142cf861fa",
+      "size": 761,
+      "required": true
+    },
+    {
+      "path": "config/subtitle_colors.json",
+      "name": "subtitle_colors.json",
+      "sha1": "d665d3639d3327f632cfa1b4ef603447496786fd",
+      "size": 2642,
+      "required": true
+    },
+    {
+      "path": "config/subtitlemod.json",
+      "name": "subtitlemod.json",
+      "sha1": "5fb5f7484a4337cc9c20ec79f1da024ec72bccf3",
+      "size": 219,
+      "required": true
+    },
+    {
+      "path": "config/transition.json",
+      "name": "transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "size": 97,
+      "required": true
+    },
+    {
+      "path": "config/trender.json",
+      "name": "trender.json",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0",
+      "size": 47,
+      "required": true
+    },
+    {
+      "path": "config/waterconfig.toml",
+      "name": "waterconfig.toml",
+      "sha1": "cf332c3007cd0a708868dea011847559ea90ead6",
+      "size": 677,
+      "required": true
+    },
+    {
+      "path": "config/watermedia.toml",
+      "name": "watermedia.toml",
+      "sha1": "354340220c802b3c3dc615e01b4deb57b2adcd03",
+      "size": 9598,
+      "required": true
+    },
+    {
+      "path": "config/world-host.json5",
+      "name": "world-host.json5",
+      "sha1": "5cf33ad950ea02733f40ff5519cc21c0374bbabb",
+      "size": 331,
+      "required": true
+    },
+    {
+      "path": "config/worldedit/worldedit.properties",
+      "name": "worldedit.properties",
+      "sha1": "9c43c3e8d4309c745f9ef54b6e96801ddac0d175",
+      "size": 2546,
+      "required": true
+    },
+    {
+      "path": "mods/Axiom-6.1.3-for-MC1.21.1.jar",
+      "name": "Axiom-6.1.3-for-MC1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/vHcXJQqi/Axiom-6.1.3-for-MC1.21.1.jar",
+      "sha1": "dd65ba58aa416aafbab9b306f56fcf6fab1db9ca",
+      "size": 47177991,
+      "required": true
+    },
+    {
+      "path": "mods/arrp-0.10.0.jar",
+      "name": "arrp-0.10.0.jar",
+      "sha1": "a2d220f23b866ae63f7a9a81c75f39268fbe02c5",
+      "size": 155998,
+      "required": true
+    },
+    {
+      "path": "mods/avalancha-navidena-fabric-1.21.1-1.11.0.jar",
+      "name": "avalancha-navidena-fabric-1.21.1-1.11.0.jar",
+      "sha1": "14f6f4ea169794a9b5d21763e0449630a5351f61",
+      "size": 3049800,
+      "required": true
+    },
+    {
+      "path": "mods/bbs-2.5-1.21.1.jar",
+      "name": "bbs-2.5-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/HNsMvuaQ/versions/nZFxJydO/bbs-2.5-1.21.1.jar",
+      "sha1": "56c4ae9fe8c2264bb0d3d3b11f6bae9f1ee72015",
+      "size": 11082162,
+      "required": true
+    },
+    {
+      "path": "mods/blockgen-1.2.3+1.21.1.jar",
+      "name": "blockgen-1.2.3+1.21.1.jar",
+      "sha1": "8ef8d360a45ed0c5c79b62f0d504826e6d2338c0",
+      "size": 92127,
+      "required": true
+    },
+    {
+      "path": "mods/brrp-fabric-1.0.4-1.21.1.jar",
+      "name": "brrp-fabric-1.0.4-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/JnrDtPAE/versions/GDRn4kzl/brrp-fabric-1.0.4-1.21.1.jar",
+      "sha1": "da2ac8ced9d62f05f9b93f21549d2f927ae9f4e1",
+      "size": 200631,
+      "required": true
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "name": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
+      "size": 1536680,
+      "required": true
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "name": "fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+      "size": 2453994,
+      "required": true
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584,
+      "required": true
+    },
+    {
+      "path": "mods/fabric-runiclib-1.21.1-5.0.7.jar",
+      "name": "fabric-runiclib-1.21.1-5.0.7.jar",
+      "url": "https://cdn.modrinth.com/data/mk0Htq87/versions/vzNytDr7/fabric-runiclib-1.21.1-5.0.7.jar",
+      "sha1": "82742eeedb3cb4eb1cbc6749c42a7b45e81636fe",
+      "size": 183545,
+      "required": true
+    },
+    {
+      "path": "mods/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+      "name": "fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar",
+      "sha1": "6a552809f1ee0341775dbfbc7116100358d17e96",
+      "size": 38594875,
+      "required": true
+    },
+    {
+      "path": "mods/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+      "name": "fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/2mnTqHwL/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+      "sha1": "e844b5bdd684a95080cc7037542cb2f7e2a4da4c",
+      "size": 10203,
+      "required": true
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "name": "ferritecore-7.0.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+      "size": 123450,
+      "required": true
+    },
+    {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "name": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
+      "size": 2791343,
+      "required": true
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "name": "konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
+      "size": 786695,
+      "required": true
+    },
+    {
+      "path": "mods/laberinto-del-grunon-fabric-1.21.1-23.0.0.jar",
+      "name": "laberinto-del-grunon-fabric-1.21.1-23.0.0.jar",
+      "sha1": "678743a88b5586fceb9144d1f357b94dace02618",
+      "size": 627422,
+      "required": true
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "name": "melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+      "size": 188035,
+      "required": true
+    },
+    {
+      "path": "mods/noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "name": "noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/hasdd01q/versions/bQdp8Lez/noisium-fabric-2.7.0%2Bmc1.21-1.21.1.jar",
+      "sha1": "b202a0d63069ad80a802bb20936b254252a4dae0",
+      "size": 216393,
+      "required": true
+    },
+    {
+      "path": "mods/notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+      "name": "notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/9CfN3uQ6/notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+      "sha1": "44f62a9394001b0884021a27aafa047f63e62ff5",
+      "size": 1878956,
+      "required": true
+    },
+    {
+      "path": "mods/rsp-1.0.0.jar",
+      "name": "rsp-1.0.0.jar",
+      "sha1": "730de3c530a23836571397b9c9a64606237f56ae",
+      "size": 36220,
+      "required": true
+    },
+    {
+      "path": "mods/skinrestorer-2.11.1+1.21-fabric.jar",
+      "name": "skinrestorer-2.11.1+1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/lvRKajvV/skinrestorer-2.11.1%2B1.21-fabric.jar",
+      "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72",
+      "size": 291538,
+      "required": true
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13-beta.2+mc1.21.1.jar",
+      "name": "sodium-fabric-0.8.13-beta.2+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/QV48eyCs/sodium-fabric-0.8.13-beta.2%2Bmc1.21.1.jar",
+      "sha1": "d01f2112698d08b052d042c68c1206af790e660a",
+      "size": 1574596,
+      "required": true
+    },
+    {
+      "path": "mods/vsfpack-1.2.3.jar",
+      "name": "vsfpack-1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/ixKQAS0h/versions/cfR8C0vx/vsfpack-1.2.3.jar",
+      "sha1": "7787dc5459b01ad9c0a3f560891f46a3c29cc11f",
+      "size": 186784,
+      "required": true
+    },
+    {
+      "path": "mods/watermedia-3.0.4.jar",
+      "name": "watermedia-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
+      "required": true
+    },
+    {
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "name": "watermedia_binaries-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
+      "required": true
+    },
+    {
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "name": "worldedit-mod-7.3.8.jar",
+      "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar",
+      "sha1": "924fe181a29bd66be6783f6d589968ab0ee02250",
+      "size": 6222854,
+      "required": true
+    },
+    {
+      "path": "resourcepacks/§a§lU§f§ll§a§lt§f§li§a§lm§f§lo §c§lR§f§le§c§lg§f§la§c§ll§f§lo (3).zip",
+      "name": "§a§lU§f§ll§a§lt§f§li§a§lm§f§lo §c§lR§f§le§c§lg§f§la§c§ll§f§lo (3).zip",
+      "sha1": "e5edce19d76726a3f2e8bda8c85857ba813fc239",
+      "size": 648703,
+      "required": true
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "name": "ComplementaryReimagined_r5.10.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+      "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
+      "size": 567387,
+      "required": true
+    },
+    {
+      "path": "shaderpacks/Ray-0.1.0a0-37c865d-nightly.zip",
+      "name": "Ray-0.1.0a0-37c865d-nightly.zip",
+      "sha1": "c16f1a155dc6a3e7112445310631296bda8fd90a",
+      "size": 13201048,
+      "required": true
+    }
+  ],
+  "fabric": "0.19.5",
   "server": {
     "host": "172.96.143.37",
     "port": 30151

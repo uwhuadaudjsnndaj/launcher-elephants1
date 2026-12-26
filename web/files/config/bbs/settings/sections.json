@@ -1,0 +1,13 @@
+{
+    "sections": {
+        "states": {
+            "replay_timeline_pose": false,
+            "film_props_player": true,
+            "replay_props_position": true,
+            "film_props_details": false,
+            "form_general_movement": true,
+            "replay_props_rotation": true,
+            "form_general_hitbox": true
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "procedural": false,
+  "culling": false,
+  "scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "ui_scale": 1.0
+}
