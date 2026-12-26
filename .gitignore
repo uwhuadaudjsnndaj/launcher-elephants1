@@ -1,0 +1,9 @@
+node_modules/
+dist/
+tools/mods/*.jar
+tools/mods/optional/*.jar
+*.log
+.DS_Store
+
+# Webhook y otros secretos
+src/main/secrets.json

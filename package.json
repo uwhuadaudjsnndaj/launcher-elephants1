@@ -1,0 +1,80 @@
+{
+  "name": "elephants-launcher",
+  "productName": "Elephants Launcher",
+  "version": "1.3.0",
+  "description": "Launcher oficial de Elephants Creators para eventos de Minecraft",
+  "main": "src/main/main.js",
+  "author": "Elephants Creators",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "start:local": "electron . --local",
+    "serve": "node tools/serve-local.js",
+    "manifest": "node tools/generate-manifest.js",
+    "dist": "electron-builder --win --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9",
+    "extract-zip": "^2.0.1",
+    "minecraft-launcher-core": "^3.18.2",
+    "msmc": "^5.0.5",
+    "tar": "^7.4.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.elephantcreators.launcher",
+    "productName": "Elephants Launcher",
+    "artifactName": "Elephants-Launcher-Setup-${version}.${ext}",
+    "copyright": "Elephants Creators",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Elephants Launcher",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "language": "3082",
+      "displayLanguageSelector": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/uninstallerSidebar.bmp",
+      "installerHeader": "build/installerHeader.bmp",
+      "uninstallDisplayName": "Elephants Launcher"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "uwhuadaudjsnndaj",
+        "repo": "launcher-elephants1",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

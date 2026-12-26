@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es" data-theme="chafasafio">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://mc-heads.net https://cdn.discordapp.com data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Elephants Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="titlebar">
+    <div class="brand">
+      <img class="logo" src="assets/elephant.png" alt="" draggable="false">
+      <div class="brand-text"><strong>ELEPHANTS</strong><span>LAUNCHER</span></div>
+    </div>
+    <span id="localBadge" class="badge-local" hidden>PRUEBA LOCAL</span>
+    <div class="grow"></div>
+
+    <button id="userChip" class="user" hidden>
+      <span id="userAvatar" class="avatar sm"></span>
+      <span class="user-info">
+        <span id="userName" class="user-name"></span>
+        <span id="userRole" class="role"><i></i><b></b></span>
+      </span>
+      <svg class="chev" viewBox="0 0 24 24" width="16" height="16"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="winctl">
+      <button id="btnMin" title="Minimizar"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <button id="btnClose" class="close" title="Cerrar"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+  </header>
+
+  <div id="userMenu" class="menu" hidden>
+    <button id="menuSettings">Ajustes</button>
+    <button id="menuFolder">Abrir carpeta del juego</button>
+    <button id="menuDiscordOut">Cerrar sesión de Discord</button>
+    <div class="sep"></div>
+    <button id="menuLogout" class="danger">Cambiar de modo</button>
+  </div>
+
+  <main>
+    <!-- DISCORD (obligatorio) -->
+    <section id="discordView" class="view login" hidden>
+      <div class="mode-wrap narrow">
+        <img class="logo big" src="assets/elephant.png" alt="" draggable="false">
+        <h1>Elephants Launcher</h1>
+        <p class="lead">Para jugar debes estar en el Discord de Elephants y tener el rol <b>Jugador</b>.</p>
+        <button id="btnDiscord" class="btn-discord">Iniciar sesión con Discord</button>
+        <button id="btnJoin" class="btn-ghost join" hidden>Unirme al Discord</button>
+        <p id="discordMsg" class="msg" hidden></p>
+      </div>
+    </section>
+
+    <!-- ELEGIR MODO -->
+    <section id="loginView" class="view login" hidden>
+      <div class="mode-wrap">
+        <img class="logo big" src="assets/elephant.png" alt="" draggable="false">
+        <h1>Elephants Launcher</h1>
+        <p class="lead">Elige cómo quieres jugar. Puedes cambiarlo cuando quieras.</p>
+
+        <div class="modes">
+          <div class="mode-card premium">
+            <span class="tag">ONLINE</span>
+            <h2>Modo Premium</h2>
+            <p>Entra con tu cuenta de Microsoft con Minecraft Java Edition. Usas tu nombre y tu skin oficiales.</p>
+            <button id="btnPremium" class="btn-ms">Iniciar sesión con Microsoft</button>
+          </div>
+
+          <div class="mode-card offline">
+            <span class="tag">OFFLINE</span>
+            <h2>Modo No premium</h2>
+            <p>No necesitas cuenta. Solo escribe el nombre con el que quieres jugar.</p>
+            <input id="offlineNick" maxlength="16" spellcheck="false" autocomplete="off" placeholder="Tu nombre (3 a 16)">
+            <button id="btnOffline" class="btn-primary wide">Entrar sin cuenta</button>
+          </div>
+        </div>
+        <p id="loginMsg" class="msg" hidden></p>
+      </div>
+    </section>
+
+    <!-- HOME -->
+    <section id="homeView" class="view home" hidden>
+      <div class="hero">
+        <div class="particles" id="particles" aria-hidden="true"></div>
+
+        <div class="hero-top">
+          <div id="eventBadge" class="event-badge" hidden>
+            <i class="live"></i><span id="eventText"></span>
+          </div>
+        </div>
+
+        <div class="hero-center">
+          <img class="event-logo" src="assets/event.png" alt="El Último Regalo" draggable="false">
+        </div>
+
+        <div class="play-panel">
+          <div id="progressWrap" class="progress-wrap" hidden>
+            <div class="progress-head"><span id="progLabel"></span><span id="progPct"></span></div>
+            <div class="bar"><div id="progBar"></div></div>
+            <div id="progDetail" class="detail"></div>
+          </div>
+          <div id="logPanel" class="log-panel" hidden>
+            <div class="log-head">
+              <b>Registro del error</b>
+              <span class="grow"></span>
+              <button id="logCopy" class="mini">Copiar</button>
+              <button id="logOpen" class="mini">Abrir archivo</button>
+              <button id="logHide" class="mini" aria-label="Ocultar">✕</button>
+            </div>
+            <pre id="logText"></pre>
+          </div>
+          <div id="errorBox" class="error" hidden>
+            <span id="errorText"></span>
+            <button id="btnRetry" class="btn-retry" hidden>Reintentar</button>
+          </div>
+          <div class="play-row">
+            <button id="btnPlay" class="btn-play"><span id="playLabel">JUGAR</span><small id="playSub"></small></button>
+            <button id="btnSettings" class="btn-gear" title="Ajustes" aria-label="Ajustes">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1.11 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01A1.7 1.7 0 0 0 10 3.09V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01A1.7 1.7 0 0 0 20.91 10H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.56 1.03z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="card profile">
+          <h3>Perfil de juego</h3>
+          <div class="p-head">
+            <span id="pAvatar" class="avatar lg"></span>
+            <div class="p-id">
+              <b id="pName">—</b>
+              <span id="pMc" class="p-mc"></span>
+              <span id="pMode" class="pill"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card srv" id="srvCard" hidden>
+          <i id="srvDot" class="dot"></i>
+          <div class="srv-txt"><b id="srvCount">—</b><span id="srvLabel">jugadores en línea</span></div>
+        </div>
+
+        <div class="card links" id="linksCard" hidden>
+          <h3>Comunidad</h3>
+          <div id="linksBox" class="links-box"></div>
+        </div>
+
+        <div class="card grow">
+          <h3>Novedades</h3>
+          <div id="news" class="news"></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="updateBar" class="update" hidden>
+    <span id="updateText"></span>
+    <button id="btnUpdate" hidden>Reiniciar y actualizar</button>
+  </div>
+
+  <!-- REGLAS -->
+  <div id="rulesModal" class="modal" hidden>
+    <div class="dialog rules">
+      <header>
+        <h3>Normas del Servidor</h3>
+        <button id="btnCloseRules" class="x">✕</button>
+      </header>
+      <div id="rulesBody" class="dialog-body rules-body"></div>
+      <footer>
+        <span class="rules-foot">Si tienes dudas, abre un ticket en el Discord.</span>
+        <button id="btnRulesOk" class="btn-primary rules-ok">Entendido</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- AJUSTES -->
+  <div id="modal" class="modal" hidden>
+    <div class="dialog">
+      <header>
+        <h3>Ajustes</h3>
+        <button id="btnCloseSettings" class="x">✕</button>
+      </header>
+      <nav class="tabs" id="tabs">
+        <button data-tab="general" class="on">General</button>
+        <button data-tab="game">Juego</button>
+        <button data-tab="adv">Avanzado</button>
+        <button data-tab="log">Registro</button>
+      </nav>
+
+      <div class="dialog-body">
+        <!-- GENERAL -->
+        <div class="pane" data-pane="general">
+          <div class="field">
+            <span>Color del launcher</span>
+            <div id="themes" class="themes">
+              <button data-theme="chafasafio" title="Navidad"></button>
+              <button data-theme="violeta" title="Violeta"></button>
+              <button data-theme="esmeralda" title="Esmeralda"></button>
+              <button data-theme="oceano" title="Océano"></button>
+              <button data-theme="rubi" title="Rubí"></button>
+            </div>
+          </div>
+          <div class="field">
+            <span>Al iniciar el juego</span>
+            <div class="seg" id="segClose">
+              <button data-v="hide">Ocultar launcher</button>
+              <button data-v="keep">Mantenerlo abierto</button>
+            </div>
+          </div>
+          <label class="switch" style="display:none"><input id="setPresence" type="checkbox"><span><b>Mostrar mi actividad en Discord</b><small>Aparece «Jugando» con el nombre del evento en tu estado de Discord.</small></span></label>
+          <label class="switch"><input id="setMotion" type="checkbox"><span><b>Reducir efectos visuales</b><small>Desactiva animaciones y partículas. Útil en PCs modestos.</small></span></label>
+          <label class="switch"><input id="setAuto" type="checkbox"><span><b>Conectar al servidor automáticamente</b><small>Entra directo al servidor del evento al abrir Minecraft.</small></span></label>
+        </div>
+
+        <!-- JUEGO -->
+        <div class="pane" data-pane="game" hidden>
+          <label class="field">
+            <span>Memoria RAM máxima <b id="ramVal"></b></span>
+            <button id="btnRamRec" type="button" class="link-btn"></button>
+            <input id="setRam" type="range" min="2" max="8" step="1">
+            <div class="ticks" id="ramTicks"></div>
+            <small id="ramHint"></small>
+          </label>
+          <div class="field">
+            <span>Resolución de la ventana</span>
+            <div class="res">
+              <input id="setW" type="number" min="0" max="7680" placeholder="Ancho">
+              <i>×</i>
+              <input id="setH" type="number" min="0" max="4320" placeholder="Alto">
+            </div>
+            <small>Déjala en 0 para usar la resolución por defecto del juego.</small>
+          </div>
+          <div class="field">
+            <span>Perfil de rendimiento</span>
+            <div class="seg" id="segPerf">
+              <button data-v="standard">Estándar</button>
+              <button data-v="optimized">Optimizado</button>
+              <button data-v="low">PC modesto</button>
+            </div>
+            <small id="perfHint"></small>
+          </div>
+          <label class="switch"><input id="setFull" type="checkbox"><span><b>Pantalla completa</b><small>Ignora la resolución de arriba.</small></span></label>
+        </div>
+
+        <!-- AVANZADO -->
+        <div class="pane" data-pane="adv" hidden>
+          <label class="field">
+            <span>Ruta de Java personalizada</span>
+            <input id="setJava" type="text" spellcheck="false" autocomplete="off" placeholder="Vacío = automática (recomendado)">
+          </label>
+          <label class="field">
+            <span>Argumentos de JVM extra</span>
+            <input id="setJvm" type="text" spellcheck="false" autocomplete="off" placeholder="-XX:+UseG1GC -Dfile.encoding=UTF-8">
+            <small>Solo se aceptan argumentos que empiecen con “-”.</small>
+          </label>
+          <div class="field">
+            <span>Descargas simultáneas</span>
+            <div class="seg" id="segConc">
+              <button data-v="2">2</button><button data-v="4">4</button><button data-v="6">6</button><button data-v="8">8</button>
+            </div>
+          </div>
+          <div class="field">
+            <span>Carpeta del juego</span>
+            <div class="dir">
+              <input id="setDir" type="text" readonly spellcheck="false">
+              <button id="btnDirPick" class="btn-ghost">Cambiar…</button>
+              <button id="btnDirReset" class="btn-ghost">Por defecto</button>
+            </div>
+            <small>Si la cambias, el juego se vuelve a descargar en la nueva carpeta.</small>
+          </div>
+          <div id="optionalBox" class="optional" hidden>
+            <h4>Mods opcionales</h4>
+            <div id="optionalList"></div>
+          </div>
+          <div class="tools">
+            <button id="btnFolder" class="btn-ghost">Abrir carpeta del juego</button>
+            <button id="btnRepair" class="btn-ghost">Reinstalar mods</button>
+            <button id="btnCache" class="btn-ghost">Limpiar caché</button>
+            <button id="btnReset" class="btn-ghost danger">Restablecer ajustes</button>
+          </div>
+          <p id="toolMsg" class="tool-msg" hidden></p>
+        </div>
+        <!-- REGISTRO -->
+        <div class="pane" data-pane="log" hidden>
+          <p class="hint">Aquí queda todo lo que hace el launcher y Minecraft. Si algo falla, copia el diagnóstico y envíaselo al staff.</p>
+          <pre id="logView" class="logview"></pre>
+          <div class="tools">
+            <button id="btnLogRefresh" class="btn-ghost">Actualizar</button>
+            <button id="btnLogFile" class="btn-ghost">Abrir archivo</button>
+            <button id="btnLogCopy" class="btn-ghost">Copiar registro</button>
+            <button id="btnDiag" class="btn-ghost accent">Copiar diagnóstico</button>
+          </div>
+          <button id="btnLogClear" class="link-btn danger-link">Vaciar registro</button>
+          <p id="logMsg" class="tool-msg" hidden></p>
+        </div>
+        <div id="appVer" class="ver"></div>
+      </div>
+
+      <footer>
+        <span id="saveMsg" class="msg" hidden></span>
+        <div class="grow"></div>
+        <button id="btnCancelSettings" class="btn-ghost">Cancelar</button>
+        <button id="btnSaveSettings" class="btn-primary">Guardar</button>
+      </footer>
+    </div>
+  </div>
+</div>
+<script src="renderer.js"></script>
+</body>
+</html>

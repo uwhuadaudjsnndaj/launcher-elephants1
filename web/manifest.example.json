@@ -1,0 +1,19 @@
+{
+  "name": "El Último Regalo",
+  "description": "Modpack oficial del evento de Navidad El Último Regalo · Elephants Creators.",
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "java": 21,
+  "managedDirs": [
+    "mods",
+    "config",
+    "resourcepacks"
+  ],
+  "recommendedRam": 6,
+  "files": [],
+  "fabric": "latest",
+  "server": {
+    "host": "172.96.143.37",
+    "port": 30151
+  }
+}

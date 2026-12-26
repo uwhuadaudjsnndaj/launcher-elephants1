@@ -1,0 +1,43 @@
+name: Publicar launcher
+
+# Al subir una etiqueta (v1.2.0, v1.2.1...) compila el instalador de Windows y lo publica en
+# GitHub Releases junto con latest.yml. Los launchers ya instalados detectan esa versión solos
+# y se actualizan sin que nadie tenga que volver a instalar nada.
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Versión desde la etiqueta
+        shell: bash
+        run: npm version "${GITHUB_REF_NAME#v}" --no-git-tag-version --allow-same-version
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Compilar instalador
+        run: npx electron-builder --win --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Publicar Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.exe
+            dist/*.exe.blockmap
+            dist/latest.yml
+          generate_release_notes: true
